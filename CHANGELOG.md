@@ -4,6 +4,27 @@ What changed in each version of ClientLedger Trial Balance, newest first.
 Versions with a suffix such as `-beta.1` are test versions (GitHub
 pre-releases).
 
+## 0.1.4
+
+- **Statement Writer:** the first PDF on a new install no longer fails. The
+  current portion of long-term debt has its own line under current
+  liabilities in new statement sets. The compilation report names both years
+  when two are shown, no longer mentions notes that are not there, and says
+  that disclosures are left out (untick it on the Report tab for a client
+  whose notes you attach). A report that still says "I (we)" can't be
+  finalized until you choose I or We.
+- **Starting out:** a new client with no accounts can import its balances.
+  An import takes this year's columns when the file has last year's too.
+- **Adjusting entries** take only the client's own accounts, and Claude's
+  entries follow the same rules as the window's. An entry's lines stay in the
+  order you entered them.
+- **Bank reconciliation:** tick every row at once.
+- **Lead sheets:** a tickmark lands where you click.
+- **Firm server:** a period that has an accountant's report chosen opens here.
+- **Templates:** General Business has an interest expense account.
+- Changes made through Claude Desktop show as soon as you come back to the
+  window. Long lists are no longer cut off, and headings are easier to see.
+
 ## 0.1.3
 
 - If the key that opens your books goes missing from Windows' secure
