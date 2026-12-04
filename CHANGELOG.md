@@ -4,6 +4,21 @@ What changed in each version of ClientLedger Trial Balance, newest first.
 Versions with a suffix such as `-beta.1` are test versions (GitHub
 pre-releases).
 
+## 0.1.5
+
+- **Switching periods or clients:** a screen could show the last period's
+  figures under the new period's name until it was refreshed. Fixed on the
+  trial balance, adjusting entries, bank transactions, tax codes, chart of
+  accounts, compare periods, general ledger and prior year tie-out.
+- **Closed periods** refuse new dates and checklist changes until they are
+  unlocked.
+- **Adjusting entries:** an entry changed from book to tax, or back, takes the
+  next number of its new kind instead of failing.
+- If the database stops unexpectedly, the app restarts it in a case where it
+  used to give up.
+- Security updates to the parts the app is built from.
+- Works with Vibe Trial Balance 0.1.59.
+
 ## 0.1.4
 
 - **Statement Writer:** the first PDF on a new install no longer fails. The
