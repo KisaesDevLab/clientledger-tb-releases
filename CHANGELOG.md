@@ -16,6 +16,9 @@ pre-releases).
   next number of its new kind instead of failing.
 - If the database stops unexpectedly, the app restarts it in a case where it
   used to give up.
+- **Starting the app:** it could take Windows' secure password storage for
+  unavailable and report the key to your books as missing when it was there.
+- **Claude Desktop** can open a client without naming a period.
 - Security updates to the parts the app is built from.
 - Works with Vibe Trial Balance 0.1.59.
 
