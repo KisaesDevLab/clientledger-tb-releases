@@ -49,9 +49,12 @@ here.
 
 ## Your data
 
-Installing, updating and uninstalling never touch your clients, documents,
-backups or settings (kept in `%LOCALAPPDATA%\ClientLedgerTrialBalance`). Back
-up before updating anyway: File > Back up now.
+Installing and updating never touch your clients, documents, backups or
+settings (kept in `%LOCALAPPDATA%\ClientLedgerTrialBalance`). Back up before
+updating anyway: File > Back up now.
+
+Uninstalling keeps them too, unless you answer Yes, twice, when it asks whether
+to delete them (from 0.1.6). It never deletes the second copy of your backups.
 
 ## Updates
 

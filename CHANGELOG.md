@@ -4,6 +4,15 @@ What changed in each version of ClientLedger Trial Balance, newest first.
 Versions with a suffix such as `-beta.1` are test versions (GitHub
 pre-releases).
 
+## 0.1.6
+
+- **Uninstalling** asks whether to delete all clients, documents and backups on
+  this computer too. The answer is No unless you choose Yes, twice. The second
+  copy of your backups is never deleted. Installing, updating and silent
+  uninstalls still leave your data alone.
+- **Claude Desktop:** uninstalling takes the app out of Claude Desktop's
+  settings.
+
 ## 0.1.5
 
 - **Switching periods or clients:** a screen could show the last period's
