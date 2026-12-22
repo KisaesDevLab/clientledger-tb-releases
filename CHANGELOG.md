@@ -4,6 +4,29 @@ What changed in each version of ClientLedger Trial Balance, newest first.
 Versions with a suffix such as `-beta.1` are test versions (GitHub
 pre-releases).
 
+## 0.1.7
+
+- **Clients:** "Ready for review" now means every lead sheet with accounts is
+  signed by the preparer, or every checklist task is finished. A new status,
+  "Reviewed", shows once the reviewer has signed every one. A signature the
+  balances have moved under does not count.
+- **Roll forward** starts on "Close income to retained earnings". Carrying
+  every balance and starting every account at zero are still there.
+- **Importing a trial balance:** lines that do not balance wait for an
+  "Import anyway" tick before they can be imported.
+- **Reconcile:** deleting an unfinished reconciliation asks first.
+- **Locking a period:** the window says that a lead sheet can still be signed
+  after the lock, and that a signature can no longer be removed.
+- **Assign lead sheets** says when it has added the standard lead sheets to a
+  client that had none.
+- A period with no accounts reads "No balances yet" instead of "In balance".
+- The version in the status bar no longer runs over the balance in a narrow
+  window.
+- **Claude Desktop:** a Read-only tick in Settings lets Claude read and
+  report without changing anything. It starts unticked.
+- **Ask the assistant** says where this app differs from the Vibe Trial
+  Balance help pages.
+
 ## 0.1.6
 
 - **Uninstalling** asks whether to delete all clients, documents and backups on
