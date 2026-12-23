@@ -4,6 +4,23 @@ What changed in each version of ClientLedger Trial Balance, newest first.
 Versions with a suffix such as `-beta.1` are test versions (GitHub
 pre-releases).
 
+## 0.1.9
+
+- **Installing with the app open:** Setup no longer tells you to close the app
+  and start again. It asks, then closes the app for you the way File > Exit
+  does, so the backup on closing is still made. It then waits while the app
+  finishes closing and carries on.
+- If the window was already closed but the app was still finishing (its
+  backup, or stopping its database), Setup now simply waits for it.
+- Claude Desktop's connection to the app no longer blocks Setup. Setup ends
+  it. If Claude cannot reach the app after the update, quit Claude Desktop
+  and open it again.
+- If something still will not close after five minutes, Setup names it and
+  asks before ending it.
+- A silent install (winget, a script) closes an open app without asking, and
+  never forces anything: it stops with a message instead.
+- The uninstaller closes the open app the same way.
+
 ## 0.1.8
 
 - **Year-end guide for Claude:** with Claude Desktop (or another AI app)
