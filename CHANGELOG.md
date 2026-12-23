@@ -4,6 +4,28 @@ What changed in each version of ClientLedger Trial Balance, newest first.
 Versions with a suffix such as `-beta.1` are test versions (GitHub
 pre-releases).
 
+## 0.1.8
+
+- **Year-end guide for Claude:** with Claude Desktop (or another AI app)
+  connected, Claude now gets this app's own guide to a client's year-end
+  through the connection, with nothing to install. Ask it for a year-end and
+  it works phase by phase: reading what you upload, finding or setting up the
+  client, roll forward, the prior year tie-out, lead sheets and tax codes,
+  loading balances or entering activity, reconciling each area and proposing
+  entries, M-1, the tax export check, a review memo and a client request
+  list. It asks before it enters anything. With Read-only ticked it does the
+  same work as a review and shows what it would enter.
+- **General ledger review:** part of that guide. Give Claude the client's
+  general ledger and it reads the transactions for likely problems, such as
+  expenses that should be capitalized, loan principal or owner items in
+  expense, mixed-up payees, duplicates and cutoff, then goes through what it
+  found with you by question and answer.
+- **Settings > Claude Desktop > Save the year-end skill...** saves the same
+  guide as a file to upload in Claude Desktop (Customize > Skills), for those
+  who want it in Claude's own Skills list.
+- **Working Trial Balance report:** the last column no longer runs off the
+  right edge of the page, and thin lines now separate the columns.
+
 ## 0.1.7
 
 - **Clients:** "Ready for review" now means every lead sheet with accounts is
